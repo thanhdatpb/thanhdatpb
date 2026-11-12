@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Software Engineer · AI Native Engineer</b><br>
-  Backend-focused · 2+ years of experience
+  Backend-focused · 3+ years of experience
 </p>
 
 ---
